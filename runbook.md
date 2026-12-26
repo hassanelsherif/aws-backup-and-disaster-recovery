@@ -3,7 +3,8 @@
 ## Deploy infrastructure
 
 ```bash
-cd projects/p05-backup-dr
+git clone https://github.com/hassanelsherif/aws-backup-and-disaster-recovery.git
+cd aws-backup-and-disaster-recovery
 docker-compose up -d localstack
 
 cd terraform
